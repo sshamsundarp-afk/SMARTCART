@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f2;
+    color: #26332a;
+}
+/* HEADER */
+.header {
+    background: #14532d;
+    color: white;
+    padding: 20px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.header h1 {
+    font-size: 28px;
+}
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+.search-box input {
+    width: 300px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+/* BUTTONS */
+button {
+    padding: 11px 18px;
+    border: none;
+    background: #65a30d;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: bold;
+}
+button:hover {
+    background: #3f6212;
+}
+/* HERO */
+.hero {
+    min-height: 320px;
+    background: linear-gradient(120deg, #dcfce7, #bbf7d0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h2 {
+    font-size: 40px;
+    color: #14532d;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+/* SECTIONS */
+.brands,
+.categories,
+.image-search,
+.products,
+.wishlist,
+.cart,
+.comparison,
+.model-section {
+    padding: 40px 4%;
+    text-align: center;
+}
+section h2 {
+    color: #14532d;
+    margin-bottom: 22px;
+}
+/* BRAND AND CATEGORY */
+.brand-list,
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+/* MODEL SELECT */
+.model-section {
+    background: #ecfccb;
+}
+.model-section select,
+.compare-select select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 260px;
+    margin: 10px;
+    font-size: 15px;
+}
+/* IMAGE SEARCH */
+.image-search {
+    background: #ecfccb;
+}
+.image-search input {
+    padding: 12px;
+    margin: 15px;
+}
+#image-preview {
+    display: block;
+    border-radius: 10px;
+    object-fit: contain;
+}
+/* PRODUCTS */
+#product-list,
+#wishlist-list,
+#cart-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 25px;
+}
+.product-card {
+    background: white;
+    width: 260px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000018;
+    transition: 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #00000025;
+}
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+.product-card h3 {
+    margin: 12px 0;
+    color: #14532d;
+}
+.product-card p {
+    margin: 8px;
+}
+/* COMPARISON */
+.comparison {
+    background: #ecfccb;
+}
+#comparison-result {
+    margin-top: 25px;
+}
+#comparison-result table {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+#comparison-result th,
+#comparison-result td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: center;
+}
+#comparison-result th {
+    background: #14532d;
+    color: white;
+}
+/* FOOTER */
+footer {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+footer p {
+    margin-top: 10px;
+}
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        justify-content: center;
+        text-align: center;
+    }
+    .search-box input {
+        width: 200px;
+    }
+    .hero h2 {
+        font-size: 27px;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .product-card {
+        width: 90%;
+        max-width: 320px;
+    }
+    .model-section select,
+    .compare-select select {
+        width: 90%;
+    }
+}
+.hero-banner {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+.hero-banner img {
+    width: 100%;
+    height: 660px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+.brands-image {
+    width: 100%;
+    max-width: 2300px;
+    height: 1000px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}

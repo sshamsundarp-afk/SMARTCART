@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTCART - Tractor Spare Parts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>🚜 SMARTCART</h1>
+    <div class="search-box">
+        <input type="text" id="search"
+        placeholder="Search tractor spare parts...">
+        <button onclick="searchProducts()">Search</button>
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#brands">Brands</a>
+        <a href="#categories">Categories</a>
+        <a href="#comparison">Compare</a>
+        <a href="#wishlist">❤️ Wishlist</a>
+        <a href="#cart">🛒 Cart</a>
+    </nav>
+</header>
+<section class="hero-banner">
+    <img src="images/smartcart-home.png" alt="SMARTCART Home">
+</section>
+<section class="hero">
+    <div>
+        <h2>Everything Your Tractor Needs!</h2>
+        <p>Find Genuine Tractor Spare Parts From All Major Brands.</p>
+        <button onclick="showProducts()">Explore Products</button>
+    </div>
+</section>
+<section id="brands" class="brands">
+    <h2>Shop By Tractor Brands</h2>
+    <img src="images/tractor-brands.png" 
+     alt="Tractor Spare Parts Brands"
+     class="brands-image">
+    <div class="brand-list">
+        <button onclick="filterBrand('Mahindra')">Mahindra</button>
+        <button onclick="filterBrand('John Deere')">John Deere</button>
+        <button onclick="filterBrand('Swaraj')">Swaraj</button>
+        <button onclick="filterBrand('Massey Ferguson')">Massey Ferguson</button>
+        <button onclick="filterBrand('Sonalika')">Sonalika</button>
+        <button onclick="filterBrand('TAFE')">TAFE</button>
+        <button onclick="filterBrand('Eicher')">Eicher</button>
+        <button onclick="filterBrand('New Holland')">New Holland</button>
+    </div>
+</section>
+<section class="model-section">
+    <h2>Select Tractor Model</h2>
+    <select id="tractor-model" onchange="filterModel()">
+        <option value="">All Tractor Models</option>
+        <option value="Eicher 380">Eicher 380</option>
+        <option value="Mahindra 575 DI">Mahindra 575 DI</option>
+        <option value="John Deere 5050D">John Deere 5050D</option>
+        <option value="Swaraj 744 FE">Swaraj 744 FE</option>
+        <option value="Massey Ferguson 241 DI">Massey Ferguson 241 DI</option>
+        <option value="Sonalika DI 750 III">Sonalika DI 750 III</option>
+    </select>
+</section>
+<section id="categories" class="categories">
+    <h2>Spare Parts Categories</h2>
+    <div class="category-list">
+        <button onclick="filterCategory('Engine Parts')">Engine Parts</button>
+        <button onclick="filterCategory('Oil Filters')">Oil Filters</button>
+        <button onclick="filterCategory('Air Filters')">Air Filters</button>
+        <button onclick="filterCategory('Hydraulic Parts')">Hydraulic Parts</button>
+        <button onclick="filterCategory('Clutch Parts')">Clutch Parts</button>
+        <button onclick="filterCategory('Electrical Parts')">Electrical Parts</button>
+        <button onclick="filterCategory('Brake Parts')">Brake Parts</button>
+    </div>
+</section>
+<section class="image-search">
+    <h2>🔍 Search Spare Parts By Image</h2>
+    <p>Upload an image of your tractor spare part.</p>
+    <input type="file" id="imageSearch" accept="image/*">
+    <button onclick="searchByImage()">Upload Image</button>
+    <p id="image-message"></p>
+    <img id="image-preview" style="display:none; width:180px; margin:15px auto;">
+</section>
+<section class="products">
+    <h2>🚜 Tractor Spare Parts</h2>
+    <p id="product-count"></p>
+    <div id="product-list"></div>
+</section>
+<section id="comparison" class="comparison">
+    <h2>⚖️ Compare Tractor Spare Parts</h2>
+    <div class="compare-select">
+        <select id="compare1">
+            <option value="">Select First Product</option>
+        </select>
+        <select id="compare2">
+            <option value="">Select Second Product</option>
+        </select>
+        <button onclick="compareProducts()">Compare Products</button>
+    </div>
+    <div id="comparison-result"></div>
+</section>
+<section id="wishlist" class="wishlist">
+    <h2>❤️ My Wishlist</h2>
+    <div id="wishlist-list"></div>
+</section>
+<section id="cart" class="cart">
+    <h2>🛒 My Shopping Cart</h2>
+    <div id="cart-list"></div>
+    <h3 id="cart-total">Total: ₹0</h3>
+    <button onclick="buyNow()">Buy Now</button>
+</section>
+<footer>
+    <h3>🚜 SMARTCART</h3>
+    <p>Your Trusted Tractor Spare Parts Shopping Platform.</p>
+    <p>© 2026 SMARTCART. All Rights Reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
